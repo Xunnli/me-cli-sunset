@@ -1,0 +1,92 @@
+# sumber : /workspaces/me-cli-sunset/MyXL.apkm
+# .so    : lib/arm64-v8a/libcardamom.so (sha256 69dc8e09c2be30e45ee07097b7cb3bccb6a128378d2151cd206c92b0de4e0ab3)
+# cert   : CN=XL Axiata,OU=XL Axiata,O=XL Axiata,L=Jakarta,ST=Jakarta,C=ID (sha256 d768fc1758cd47a0982a5ab5c68d995ddb352178dec84573fae7dadadffdce24)
+# iv     : encode(key).take(10)
+
+getApiKey
+    vT8tINqHaOxXbGE7eOWAhA==
+
+getAppsflyerAppId
+    Q3Q7CjCsDA2S4PVv5F6XQ9
+
+getCiamClientId
+    db80b743-bcb9-4c2c-b55e-5609743f0ce4
+
+getCiamClientIdSecond
+    75e937bc-5028-49f4-b832-1ca9c4fc82c9
+
+getCiamClientSecondSecret
+    Xs3sgqyqyRYs3JjTpBuohYDcGybMjb0w
+
+getCiamClientSecret
+    3dUJ8XUhX4Sj0Dp449bN1fu82tLzUgOf
+
+getCiamHmacKey
+    18b4d589826af50241177961590e6693
+
+getCiamSslCertKey
+    sha256/51kQpeds2+mInY/T/seJuRJalXEr7K4cKE7r6lCZqh0=
+
+getCiamUrl
+    https://gede.ciam.xlaxiata.co.id/
+
+getDataDogAppId
+    3ed209b8-437d-4315-ab78-b5bcb6724e10
+
+getDataDogClientToken
+    pubb9eebcd70fdb34243837f95b503ae4d2
+
+getDataDogEnvName
+    production
+
+getEncryptionKey
+    880d8e7e9b4b787aa50a3917b09fc0ec
+
+getEncryptionKeyAESCustomPrepaidAndPrio
+    C8CA5B0AC44E8F4C554EF6FBF2B92A55
+
+getEncryptionKeyHmac512
+    3c855bf981ac7bc595925d1158a8c590d04a19520d503eea309fe81d59b9f1efca05a45f753a570653a481c3eb9a9d8f82c23aa302e01ca4095c5519f44b6438
+
+getFirebaseAppCheckDebugToken
+    25321A52-7A50-4255-8EBC-59A100A5DAF0
+
+getLiveChatAesEncryptionKey
+    C8CA5B0AC44E8F4C554EF6FBF2B92A55
+
+getMedalliaAppId
+    eyJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJhcGlUb2tlblYyIiwiYXV0aFVybCI6Imh0dHBzOi8veGxheGlhdGEyLm1kLWFwaXMubWVkYWxsaWEuY29tL21vYmlsZVNESy92MS9hY2Nlc3NUb2tlbiIsImVudmlyb25tZW50IjoiZGlnaXRhbC1jbG91ZC1zaW4xIiwiY3JlYXRlVGltZSI6MTYyMTQ1NTkyOTU4MywiZG9tYWluIjoiaHR0cHM6Ly94bGF4aWF0YTIubWQtYXBpcy5tZWRhbGxpYS5jb20vIiwiYXBpVG9rZW5WMlZlcnNpb24iOjIsInByb3BlcnR5SWQiOjEwMDA1fQ.qYzveiCPmWvAAcP1Ap2pO8ZaT71GeaWG-x_2MVrj85idUPhbh9yFvH1mJhoxYZ3w6pnb2wXvejJAkNiA_gJgkkOK4Zt2exnSnjUiCrM5GfVq0Wyzxy-CCrBPokwbXs_kjcV-yg28MSGwugzulIkwLYA8omFA2mq3CX0VrgnbmlzhlTh9JqwRUbQEeVNQou0zcr_OCVRtHxCJ41b--FBg8fQdmEe2JHhahDqZz_Xv4o6ck4oySuPBf_H1XYbh0Hc1S4IsGDpspYdauc8lVNuaXYpOxH99H8bKWtvGHfs5U1M4wa9OknRh28EJ6Ai4AUX6xS1mbsW0Y23n3tHEpaCJuA
+
+getMoEngageAppId
+    Q7MGSAECA914OPCQHYKEEBD8
+
+getOptimizelyAppId
+    AZZpVvjecN9J8iS1wyN9Y
+
+getSatuEncryptionIv
+    NGY1ZTZkN2M4YjlhMGYxZQ==
+
+getSatuEncryptionKey
+    YjNlMWE5NGQyYzhmMGU1YjYzYTFkN2M5ZjBlMmI0YTU=
+
+getSslCertKey
+    sha256/amuqo08QBd5Hxsfzhb2WdqwM3l2OtUZ4QVISh+aSwz0=
+
+getXlAxisTrialXenditKey
+    xnd_public_production_JHs7lBxKLamMtjjlVPDsREAHACQtPrUyYUt4N7Fc33fbNQA4S59jdR2JWDtuI
+
+getXlEnterpriseSelfPaidXenditKey
+    xnd_public_production_NAwQlaV5CvHs0TcF4CqSUCBdhvJ5gzzksgdxCzjqKQ0kfySMc648Kjz8hph
+
+getXlEnterpriseXenditKey
+    xnd_public_production_NAwQlaV5CvHs0TcF4CqSUCBdhvJ5gzzksgdxCzjqKQ0kfySMc648Kjz8hph
+
+getXlHomeXenditKey
+    xnd_public_production_EG5mnJ1yqfWrR7b01cJOpaDUwowgvGosh5oDhA805oo0tXOgdqgKs5LcEpHVxoA
+
+getXlPrepaidXenditKey
+    xnd_public_production_LlVqXRgNNwDxUlHBI43YVgPtdGOOkixqgK64Q73hQJNE0z2uk8ZNDtYJxpO0HrGq
+
+getXlPrioXenditKey
+    xnd_public_production_8rBktCC2up0bEPpuvJxcaILokOCm5TCr3DzExxT1WVA8RU1Le7rHRWgxJSLpS
+

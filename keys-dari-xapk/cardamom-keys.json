@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "source_xapk": "/workspaces/me-cli-sunset/MyXL.apkm",
+    "source_apk": "split_config.arm64_v8a.apk",
+    "so_path": "lib/arm64-v8a/libcardamom.so",
+    "so_sha256": "69dc8e09c2be30e45ee07097b7cb3bccb6a128378d2151cd206c92b0de4e0ab3",
+    "so_size": 347160,
+    "cert_source": "base.apk :: META-INF/BNDLTOOL.RSA",
+    "cert_subject": "CN=XL Axiata,OU=XL Axiata,O=XL Axiata,L=Jakarta,ST=Jakarta,C=ID",
+    "cert_sha256": "d768fc1758cd47a0982a5ab5c68d995ddb352178dec84573fae7dadadffdce24",
+    "iv_variant": "encode(key).take(10)",
+    "getters_found": 29,
+    "decrypted": 29,
+    "extracted_at": "2026-10-17T14:13:55+00:00"
+  },
+  "keys": [
+    {
+      "getter": "getApiKey",
+      "value": "vT8tINqHaOxXbGE7eOWAhA=="
+    },
+    {
+      "getter": "getAppsflyerAppId",
+      "value": "Q3Q7CjCsDA2S4PVv5F6XQ9"
+    },
+    {
+      "getter": "getCiamClientId",
+      "value": "db80b743-bcb9-4c2c-b55e-5609743f0ce4"
+    },
+    {
+      "getter": "getCiamClientIdSecond",
+      "value": "75e937bc-5028-49f4-b832-1ca9c4fc82c9"
+    },
+    {
+      "getter": "getCiamClientSecondSecret",
+      "value": "Xs3sgqyqyRYs3JjTpBuohYDcGybMjb0w"
+    },
+    {
+      "getter": "getCiamClientSecret",
+      "value": "3dUJ8XUhX4Sj0Dp449bN1fu82tLzUgOf"
+    },
+    {
+      "getter": "getCiamHmacKey",
+      "value": "18b4d589826af50241177961590e6693"
+    },
+    {
+      "getter": "getCiamSslCertKey",
+      "value": "sha256/51kQpeds2+mInY/T/seJuRJalXEr7K4cKE7r6lCZqh0="
+    },
+    {
+      "getter": "getCiamUrl",
+      "value": "https://gede.ciam.xlaxiata.co.id/"
+    },
+    {
+      "getter": "getDataDogAppId",
+      "value": "3ed209b8-437d-4315-ab78-b5bcb6724e10"
+    },
+    {
+      "getter": "getDataDogClientToken",
+      "value": "pubb9eebcd70fdb34243837f95b503ae4d2"
+    },
+    {
+      "getter": "getDataDogEnvName",
+      "value": "production"
+    },
+    {
+      "getter": "getEncryptionKey",
+      "value": "880d8e7e9b4b787aa50a3917b09fc0ec"
+    },
+    {
+      "getter": "getEncryptionKeyAESCustomPrepaidAndPrio",
+      "value": "C8CA5B0AC44E8F4C554EF6FBF2B92A55"
+    },
+    {
+      "getter": "getEncryptionKeyHmac512",
+      "value": "3c855bf981ac7bc595925d1158a8c590d04a19520d503eea309fe81d59b9f1efca05a45f753a570653a481c3eb9a9d8f82c23aa302e01ca4095c5519f44b6438"
+    },
+    {
+      "getter": "getFirebaseAppCheckDebugToken",
+      "value": "25321A52-7A50-4255-8EBC-59A100A5DAF0"
+    },
+    {
+      "getter": "getLiveChatAesEncryptionKey",
+      "value": "C8CA5B0AC44E8F4C554EF6FBF2B92A55"
+    },
+    {
+      "getter": "getMedalliaAppId",
+      "value": "eyJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJhcGlUb2tlblYyIiwiYXV0aFVybCI6Imh0dHBzOi8veGxheGlhdGEyLm1kLWFwaXMubWVkYWxsaWEuY29tL21vYmlsZVNESy92MS9hY2Nlc3NUb2tlbiIsImVudmlyb25tZW50IjoiZGlnaXRhbC1jbG91ZC1zaW4xIiwiY3JlYXRlVGltZSI6MTYyMTQ1NTkyOTU4MywiZG9tYWluIjoiaHR0cHM6Ly94bGF4aWF0YTIubWQtYXBpcy5tZWRhbGxpYS5jb20vIiwiYXBpVG9rZW5WMlZlcnNpb24iOjIsInByb3BlcnR5SWQiOjEwMDA1fQ.qYzveiCPmWvAAcP1Ap2pO8ZaT71GeaWG-x_2MVrj85idUPhbh9yFvH1mJhoxYZ3w6pnb2wXvejJAkNiA_gJgkkOK4Zt2exnSnjUiCrM5GfVq0Wyzxy-CCrBPokwbXs_kjcV-yg28MSGwugzulIkwLYA8omFA2mq3CX0VrgnbmlzhlTh9JqwRUbQEeVNQou0zcr_OCVRtHxCJ41b--FBg8fQdmEe2JHhahDqZz_Xv4o6ck4oySuPBf_H1XYbh0Hc1S4IsGDpspYdauc8lVNuaXYpOxH99H8bKWtvGHfs5U1M4wa9OknRh28EJ6Ai4AUX6xS1mbsW0Y23n3tHEpaCJuA"
+    },
+    {
+      "getter": "getMoEngageAppId",
+      "value": "Q7MGSAECA914OPCQHYKEEBD8"
+    },
+    {
+      "getter": "getOptimizelyAppId",
+      "value": "AZZpVvjecN9J8iS1wyN9Y"
+    },
+    {
+      "getter": "getSatuEncryptionIv",
+      "value": "NGY1ZTZkN2M4YjlhMGYxZQ=="
+    },
+    {
+      "getter": "getSatuEncryptionKey",
+      "value": "YjNlMWE5NGQyYzhmMGU1YjYzYTFkN2M5ZjBlMmI0YTU="
+    },
+    {
+      "getter": "getSslCertKey",
+      "value": "sha256/amuqo08QBd5Hxsfzhb2WdqwM3l2OtUZ4QVISh+aSwz0="
+    },
+    {
+      "getter": "getXlAxisTrialXenditKey",
+      "value": "xnd_public_production_JHs7lBxKLamMtjjlVPDsREAHACQtPrUyYUt4N7Fc33fbNQA4S59jdR2JWDtuI"
+    },
+    {
+      "getter": "getXlEnterpriseSelfPaidXenditKey",
+      "value": "xnd_public_production_NAwQlaV5CvHs0TcF4CqSUCBdhvJ5gzzksgdxCzjqKQ0kfySMc648Kjz8hph"
+    },
+    {
+      "getter": "getXlEnterpriseXenditKey",
+      "value": "xnd_public_production_NAwQlaV5CvHs0TcF4CqSUCBdhvJ5gzzksgdxCzjqKQ0kfySMc648Kjz8hph"
+    },
+    {
+      "getter": "getXlHomeXenditKey",
+      "value": "xnd_public_production_EG5mnJ1yqfWrR7b01cJOpaDUwowgvGosh5oDhA805oo0tXOgdqgKs5LcEpHVxoA"
+    },
+    {
+      "getter": "getXlPrepaidXenditKey",
+      "value": "xnd_public_production_LlVqXRgNNwDxUlHBI43YVgPtdGOOkixqgK64Q73hQJNE0z2uk8ZNDtYJxpO0HrGq"
+    },
+    {
+      "getter": "getXlPrioXenditKey",
+      "value": "xnd_public_production_8rBktCC2up0bEPpuvJxcaILokOCm5TCr3DzExxT1WVA8RU1Le7rHRWgxJSLpS"
+    }
+  ]
+}
