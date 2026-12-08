@@ -1,0 +1,7 @@
+node_modules/
+.env
+refresh-tokens.json
+active.number
+bookmark.json
+ax.fp
+npm-debug.log*
